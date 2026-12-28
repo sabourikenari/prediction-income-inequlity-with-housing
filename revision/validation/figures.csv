@@ -1,0 +1,28 @@
+figure,mean_absolute_pixel_difference_0_to_255,comparison
+A1_1_prediction_residual_first_period,11.4192,Squared errors and revised axis labels
+A1_1_prediction_residual_second_period,1.2921,Squared errors and revised axis labels
+A1_1_prediction_top_rent_first_period,0.0000,Identical rendering
+A1_1_prediction_top_rent_second_period,0.0000,Identical rendering
+A1_3_pop_trans_all,5.8294,"Matched Tehran Province areas, slope 0.445 matches Section 3.3"
+A1_3_pop_trans_top,2.3954,"Matched Tehran Province areas, slope 0.954 matches Section 3.3"
+alpha_Tehran_fit_95,0.0044,"Recomputed from inputs, compare rendering"
+bottom40_share_Iran,,"New Figure A.9, shares and means checked on household records"
+house_tail_distribution_fit_pdf_1395,0.9311,"Recomputed from inputs, compare rendering"
+housing_1_international_comparison_1,44.9353,All 11 urban areas and rates match 2015 workbook counts
+income_distribution_p90_1pp,0.0000,Identical rendering
+income_houseprice_decile_year96_Tehran,1.5126,"All 100 cells match, axis titles corrected"
+income_pareto_b_Iran,,"New income comparison, HEIS and corrected series"
+income_pareto_b_Tehran,,"New income comparison, HEIS and corrected series"
+Income_shares_by_1percent_Iran_new,1.0076,See threshold check. P90 reuses benchmark incomes
+Income_shares_by_5percent_Iran_new,0.6288,See threshold check. P90 reuses benchmark incomes
+Income_shares_by_quintile2_Iran_new,0.0000,Identical rendering
+Income_shares_by_quintile2_robustness_data_cleaning,0.5883,"Three-SD screen with normal draws, old bars differ"
+income_survival_Iran,,"New income comparison, HEIS and corrected series"
+income_survival_Tehran,,"New income comparison, HEIS and corrected series"
+income_tax_joint_dist_1402,2.3926,"All 100 cells match, axis titles corrected"
+inverted_pareto_b,0.2751,"Recomputed from inputs, compare rendering"
+mccrary_test_housing_98,0.2896,"Recomputed from inputs, compare rendering"
+mccrary_test_income_98,0.0000,Identical rendering
+mean_income_change_by_decile_Iran,,"New Figure A.9, shares and means checked on household records"
+Nonresponse2,1.7762,"Redrawn from archived vector chart summaries, no raw source"
+province_share_population_transaction_new,0.3959,"Rebuilt registry shares, population counts from notebook cell 17"

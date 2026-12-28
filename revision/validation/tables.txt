@@ -1,0 +1,25 @@
+decile_income_share_surv_new  240 of 240 numeric entries match.
+house_price_summary  50 of 50 numeric entries match.
+house_rent_summary  40 of 40 numeric entries match.
+price_rent_ratio  70 of 70 numeric entries match.
+HIES_Summary_Statistics  50 of 50 numeric entries match.
+Income/expenditure  All 44 ratios match the supplied workbook and paper.
+Eight regressions  The Stata output matches the complete original tabular.
+Final cell 119, 2016, numeric column 4. Saved 1.57, rebuilt 1.58.
+Gini  Fitted-only run matches 50 of 60 published entries.
+  2015, numeric column 2 excluding year. Paper 39.17, Final 39.16.
+  2015, numeric column 3 excluding year. Paper 8.46, Final 8.45.
+  2016, numeric column 2 excluding year. Paper 44.50, Final 44.48.
+  2016, numeric column 3 excluding year. Paper 10.03, Final 10.01.
+  2016, numeric column 5 excluding year. Paper 42.80, Final 42.79.
+  2016, numeric column 6 excluding year. Paper 5.12, Final 5.11.
+  2019, numeric column 2 excluding year. Paper 42.44, Final 42.42.
+  2019, numeric column 3 excluding year. Paper 9.38, Final 9.36.
+  2019, numeric column 5 excluding year. Paper 43.18, Final 43.16.
+  2019, numeric column 6 excluding year. Paper 5.41, Final 5.40.
+Parameters  Fitted-only run matches 68 of 70 published entries.
+  2014, numeric column 3 excluding year. Paper 0.26, Final 0.25.
+  2016, numeric column 4 excluding year. Paper 1.57, Final 1.58.
+Revision Ginis  All 60 match Pareto cell 115. The housing weight replaces lambda_est.
+Revision parameters  All common columns match Pareto cell 117. Sigma and lambda_x are calculated directly from the annual fits and the two CDF slopes.
+Mean national Gini gap  Printed 5.276, revision 5.874.
